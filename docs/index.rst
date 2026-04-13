@@ -73,6 +73,7 @@ Table of Contents
    :caption: For ODrive Developers
 
    developer-guide
+   core-algorithms
    configuring-vscode
    configuring-eclipse
 
