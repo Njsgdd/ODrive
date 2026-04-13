@@ -74,6 +74,7 @@ Table of Contents
 
    developer-guide
    core-algorithms
+   stm32g431-sensored-foc-practice
    configuring-vscode
    configuring-eclipse
 
