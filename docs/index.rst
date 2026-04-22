@@ -73,6 +73,8 @@ Table of Contents
    :caption: For ODrive Developers
 
    developer-guide
+   core-algorithms
+   stm32g431-sensored-foc-practice
    configuring-vscode
    configuring-eclipse
 
